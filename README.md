@@ -1,6 +1,6 @@
-# campus-wall-sync 校园墙同步服务
-
-将 tduck 表单收到的投稿自动存入数据库，支持人工/AI 审核，后续可同步到 Halo 博客。
+# Hya-Press 校园墙同步服务
+基于ic-horizon-os的campus-wall-sync
+将 表单平台API 表单收到的投稿自动存入数据库，支持人工/AI 审核。
 
 ## 工作流程
 
